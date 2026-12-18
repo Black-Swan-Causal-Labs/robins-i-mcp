@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software if you use it in your research. When describing
+  the assessment tool, also cite Sterne et al., ROBINS-I V2 for follow-up
+  studies (draft dated 20 November 2025), https://www.riskofbias.info/.
+type: software
+title: "ROBINS-I V2 MCP Server"
+authors:
+  - family-names: "Diaz-Decaro"
+    given-names: "John"
+    affiliation: "Black Swan Causal Labs"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/Black-Swan-Causal-Labs/robins-i-mcp"
+abstract: >-
+  The ROBINS-I V2 MCP Server helps researchers assess the risk of bias
+  in a specific result from a non-randomized follow-up study of interventions.
+  It implements the 20 November 2025 draft of ROBINS-I V2 for cohort studies.
+  Through the Model Context Protocol (MCP), researchers can record responses
+  to signalling questions, link them to supporting evidence and review
+  the resulting domain judgements. Black Swan Causal Labs developed this
+  independent implementation.
+keywords:
+  - ROBINS-I V2
+  - risk of bias
+  - non-randomized studies of interventions
+  - cohort studies
+  - target trial emulation
+  - Model Context Protocol
